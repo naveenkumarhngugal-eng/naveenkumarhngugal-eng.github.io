@@ -52,9 +52,9 @@ Search `index.html` for `[` to jump through the ones still open. Here's the full
 | portrait image + alt | your photo, and a description of it | filled (navii-portrait.jpg) |
 | work section lede | one line about the work in the grid | **still a placeholder** |
 | three project cards | title, one line, two tags, link | **still placeholders** |
-| contact line | what you want to be contacted about | **still a placeholder** |
-| email link | your real email, in both the `href` and the text | **still a placeholder** |
-| three social links | Instagram, GitHub, LinkedIn | **still placeholders** |
+| contact line | what you want to be contacted about | filled (edit the sentence to your taste) |
+| email link | your real email, in both the `href` and the text | filled (naveenkumarhngugal@gmail.com) |
+| three social links | Instagram, GitHub, LinkedIn | filled |
 
 When a slot is filled, delete the `class="ph"` on that element so the grey dotted style goes away. For example:
 
@@ -182,7 +182,7 @@ It is already published: GitHub Pages, from the `main` branch of `naveenkumarhng
 
 To publish somewhere else instead, **Netlify Drop** (netlify.com/drop) takes the whole folder and gives you a link in seconds.
 
-Before you publish anywhere else, fill in the real email and social links, or the site will ship with placeholders on it.
+The email, Instagram, GitHub and LinkedIn links are live, and each social link opens in a new tab (`target="_blank"` with `rel="noopener noreferrer"`). The email address is public on the page now, so expect the occasional piece of spam.
 
 ---
 
