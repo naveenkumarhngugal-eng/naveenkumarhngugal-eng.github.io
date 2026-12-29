@@ -25,7 +25,7 @@ navii-portrait.jpg            your photo in the About card (680x850, 92 KB)
 project-this-site.jpg         card 01's image: a crop of this site's hero (1200x750)
 project-sphinx.jpg            card 02's image: a before/after panel made for that patch (1200x750)
 portrait-placeholder.svg      the grey figure that used to stand in for your photo (now unused)
-project-placeholder.svg       stands in for a project image that has none yet (card 03)
+project-placeholder.svg       grey stand-in for a card image (unused right now; a real photo or screenshot is better)
 ```
 
 Everything sits in one folder, so any photo or image you add later just goes next to `index.html` and you point at it by name.
@@ -34,13 +34,13 @@ Everything sits in one folder, so any photo or image you add later just goes nex
 
 ## Fill in your stuff
 
-Every spot that needs you reads like this:
+Every spot that used to need you read like this:
 
 > `[ One line about what you do ]`
 
-They're easy to spot in the browser: they show up grey with a dotted orange underline. In the code, each one has a comment above it starting with `👉`.
+They showed up grey with a dotted orange underline, and each one had a comment above it starting with `👉`.
 
-Search `index.html` for `[` to jump through the ones still open. Here's the full list:
+Nothing on the page is a placeholder any more. Here is what went where, so you can find and edit any of it:
 
 | Where | What goes there | Status |
 |---|---|---|
@@ -54,7 +54,7 @@ Search `index.html` for `[` to jump through the ones still open. Here's the full
 | portrait image + alt | your photo, and a description of it | filled (navii-portrait.jpg) |
 | work section lede | one line about the work in the grid | filled (edit freely) |
 | project cards 01 and 02 | title, one line, what you learned, real link, image | filled |
-| project card 03 | title, one line, two tags, link | **still a placeholder** |
+| a third project card | add one when you have it - see "Add a project" | empty for now |
 | contact line | what you want to be contacted about | filled (edit the sentence to your taste) |
 | email link | your real email, in both the `href` and the text | filled (naveenkumarhngugal@gmail.com) |
 | three social links | Instagram, GitHub, LinkedIn | filled |
@@ -73,11 +73,16 @@ becomes
 
 ## Add a project
 
+There are two cards now, and the grid sits them side by side. A third goes after card 02, same place in the file.
+
 1. Open `index.html` and find `<!-- 👉 TO ADD A PROJECT` (around the middle).
 2. Copy one whole block, from `<article class="card reveal">` down to its `</article>`.
-3. Paste it after the last card, inside `<div class="grid">`.
-4. Change the five placeholders inside: the tags, the title, the one line, the "What I learned" line, and the link.
-5. Point `src` at a real image in the same folder (1200x750 crops sit best in the grid) and rewrite its `alt`.
+3. Paste it after the last card, still inside `<div class="grid">`.
+4. Change the copy inside: the tags, the title, the one line, the "What I learned" line, and the link.
+5. Change the number badge (`<span class="card-num">02</span>`) to the next number.
+6. Point `src` at a real image in the same folder (1200x750 crops sit best in the grid) and rewrite its `alt`.
+
+Two cards fill the row. A third drops onto a second row and leaves one empty column at desktop width, which looks fine - the grid is not built for exactly two.
 
 The link is the important one:
 
@@ -87,7 +92,7 @@ The link is the important one:
 
 Cards 01 and 02 have real links, so they no longer carry `data-placeholder-link` and clicking them opens the real thing. While that attribute is on a card, clicking the link shows a small note instead of going anywhere, which is what you want while the site is still being filled in. Once every card has a real link, you can delete block 6 in `script.js`.
 
-There's a dashed "Your next project goes here" tile at the end of the grid. Delete that whole `<article class="card card-add reveal">` block when you have three real projects.
+The dashed "Your next project goes here" tile is gone, so the section shows only real work.
 
 ---
 
