@@ -7,7 +7,7 @@
    ============================================================ */
 
 /* ---------- 1. FONTS ----------
-   The two @font-face rules live in assets/fonts/fonts.css, which
+   The two @font-face rules live in fonts.css, which
    index.html loads first. They're kept separate because the font
    data is long, and it's the one file you never need to open.
    ---------------------------------------------------------------- */

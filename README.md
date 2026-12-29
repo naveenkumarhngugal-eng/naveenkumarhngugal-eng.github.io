@@ -19,12 +19,13 @@ index.html                    the page: all the words and structure
 styles.css                    how it looks: colours, type, spacing
 script.js                     the small bits of movement
 README.md                     this file
-assets/
-  favicon.svg                 the little face in the browser tab
-  portrait-placeholder.svg    stands in for your photo
-  project-placeholder.svg     stands in for project images
-  fonts/fonts.css             the two fonts, embedded (don't edit)
+fonts.css                     the two fonts, embedded (don't edit)
+favicon.svg                   the little face in the browser tab
+portrait-placeholder.svg      stands in for your photo
+project-placeholder.svg       stands in for project images
 ```
+
+Everything sits in one folder, so any photo or image you add later just goes next to `index.html` and you point at it by name.
 
 ---
 
@@ -87,17 +88,17 @@ There's a dashed "Your next project goes here" tile at the end of the grid. Dele
 
 ## Add your photo
 
-1. Put your photo in the `assets` folder, for example `assets/me.jpg`.
+1. Put your photo in the same folder as `index.html`, for example `me.jpg`.
 2. In `index.html`, find the portrait block in the about section.
 3. Change `src` to your file name, and rewrite `alt` so it describes the photo:
 
 ```html
-<img src="assets/me.jpg" alt="Navii at a laptop, mid edit" width="640" height="800" loading="lazy">
+<img src="me.jpg" alt="Navii at a laptop, mid edit" width="640" height="800" loading="lazy">
 ```
 
 Keep `width` and `height` roughly right (a 4:5 photo works best). They stop the page from jumping while the image loads.
 
-The same goes for project images: drop the file in `assets`, change the `src` and the `alt` on the card you're filling in. Around 1200 × 750 looks best there.
+The same goes for project images: drop the file in the same folder, change the `src` and the `alt` on the card you're filling in. Around 1200 × 750 looks best there.
 
 ---
 
@@ -126,7 +127,7 @@ Want to check a colour is readable? Put the text colour and the background colou
 
 ## Change the fonts
 
-The two fonts are Bricolage Grotesque (headings) and Inter (body). They're embedded inside `assets/fonts/fonts.css` so the site still looks right when you open it from your own folder, which browsers otherwise block.
+The two fonts are Bricolage Grotesque (headings) and Inter (body). They're embedded inside `fonts.css` so the site still looks right when you open it from your own folder, which browsers otherwise block.
 
 To swap them, the simplest way is Google Fonts:
 
