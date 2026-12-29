@@ -153,6 +153,16 @@ Three of them, all hand-drawn as inline SVG inside `index.html`:
 
 Their colours come from the palette (`--accent`, `--accent-2`, `--accent-3`), so they change with your colours.
 
+Each one also reacts when the cursor lands on it. The moods are listed in the `data-moods` attribute on each `<svg>` in `index.html`:
+
+- the blob: `happy,think,grumpy`
+- the one-eyed one: `happy,surprised,think`
+- the cat: `happy,shy,think`
+
+It moves to the next mood on each hover, so hovering a few times shows them all. Happy gives it closed happy eyes, a grin, a little bounce and a sparkle. Thinking rolls the eyes up, flattens the mouth, tilts the head and floats a question mark. Grumpy drops the eyelids into a heavy brow and turns the corners of the mouth down. Surprised pops the eye wide open, and shy hides the eyes behind happy lids and turns the cheeks up.
+
+To give a character different moods, change that attribute to any of `happy`, `think`, `grumpy`, `surprised`, `shy`. To change what a mood looks like, edit section 7b of `styles.css`. None of it fires on a phone or tablet, because there is no cursor there to hover with.
+
 Their movement lives in `styles.css` section 7:
 
 - `@keyframes float` is the gentle up and down

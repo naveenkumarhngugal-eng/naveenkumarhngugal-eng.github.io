@@ -399,6 +399,64 @@ h1, h2, h3 {
 .char-blob:hover .arm-right,
 .char-blob.is-greeting .arm-right { animation: wave 1.5s var(--ease) 2; }
 
+/* ---------- 7b. MOODS ----------
+   Each character lists its moods in data-moods in the HTML. script.js adds
+   one is-<mood> class when the cursor lands on it; these rules swap the face
+   and tilt the body. Touch screens never trigger any of it. */
+.char { transition: rotate .35s var(--ease), scale .35s var(--ease); transform-origin: 50% 88%; }
+
+.char .eyes-happy, .char .eyes-grumpy, .char .eyes-wide,
+.char .mouth-open, .char .mouth-o, .char .mouth-flat, .char .mouth-frown,
+.char .mark { opacity: 0; }
+.char .eyes, .char .mouth, .char .mark { transition: opacity .16s var(--ease); }
+
+/* only the drawn shapes catch the cursor, not the empty corners of the box */
+.char { pointer-events: none; }
+.char .char-body, .char .arm, .char .eyes, .char .mouth { pointer-events: auto; }
+
+.char.is-happy .eyes-normal,
+.char.is-grumpy .eyes-normal,
+.char.is-surprised .eyes-normal,
+.char.is-shy .eyes-normal { opacity: 0; }
+.char.is-happy .eyes-happy,
+.char.is-shy .eyes-happy,
+.char.is-grumpy .eyes-grumpy,
+.char.is-surprised .eyes-wide { opacity: 1; }
+
+.char.is-happy .mouth-smile,
+.char.is-think .mouth-smile,
+.char.is-grumpy .mouth-smile,
+.char.is-surprised .mouth-smile { opacity: 0; }
+.char.is-happy .mouth-open,
+.char.is-think .mouth-flat,
+.char.is-grumpy .mouth-frown,
+.char.is-surprised .mouth-o { opacity: 1; }
+
+.char.is-happy .mark-spark,
+.char.is-think .mark-q { opacity: 1; animation: pop .45s var(--ease); }
+
+/* thinking: the eyes roll up and the blink pauses */
+.char.is-think .pupil { transform: translate(3px, -4px); }
+.char.is-think .eye { animation-play-state: paused; }
+
+/* the whole body leans into the mood */
+.char.is-happy { scale: 1.05; }
+.char.is-think { rotate: -6deg; }
+.char.is-grumpy { rotate: 4deg; scale: .96; }
+.char.is-surprised { scale: 1.08; }
+.char.is-shy { rotate: -4deg; scale: .97; }
+.char.is-shy .blush { opacity: 1; }
+.char.is-happy .blush { opacity: .85; }
+
+.mark-q { font-family: var(--font-display); font-size: 30px; font-weight: 700; fill: var(--accent-deep); }
+.mark-spark { transform-box: fill-box; transform-origin: center; }
+
+@keyframes pop {
+  0%   { opacity: 0; transform: scale(.4); }
+  60%  { transform: scale(1.18); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
 @keyframes float {
   0%, 100% { transform: translateY(0) rotate(0deg); }
   50%      { transform: translateY(-11px) rotate(-1.2deg); }

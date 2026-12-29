@@ -79,7 +79,7 @@
         <div class="stage" aria-hidden="true">
           <span class="stage-blob"></span>
 
-          <svg class="char char-blob" viewBox="0 0 220 220" data-parallax="-0.09" focusable="false">
+          <svg class="char char-blob" viewBox="0 0 220 220" data-parallax="-0.09" data-moods="happy,think,grumpy" focusable="false">
             <ellipse class="char-shadow" cx="110" cy="166" rx="50" ry="8"/>
             <!-- arm, left -->
             <path class="arm arm-left" d="M52 128c-14 6-22 16-24 28" fill="none" stroke="var(--accent-deep)" stroke-width="10" stroke-linecap="round"/>
@@ -90,21 +90,58 @@
               <path d="M166 114c15-3 26-12 31-25" fill="none" stroke="var(--accent-deep)" stroke-width="10" stroke-linecap="round"/>
               <circle cx="199" cy="85" r="7" fill="var(--accent-deep)"/>
             </g>
-            <!-- face -->
-            <g class="eye eye-l"><ellipse cx="90" cy="98" rx="8.5" ry="10.5" fill="var(--paper)"/><g class="pupil"><circle cx="90" cy="100" r="4.6" fill="var(--ink)"/></g></g>
-            <g class="eye eye-r"><ellipse cx="132" cy="98" rx="8.5" ry="10.5" fill="var(--paper)"/><g class="pupil"><circle cx="132" cy="100" r="4.6" fill="var(--ink)"/></g></g>
-            <ellipse cx="72" cy="116" rx="9" ry="5.5" fill="var(--accent-deep)" opacity=".55"/>
-            <ellipse cx="150" cy="116" rx="9" ry="5.5" fill="var(--accent-deep)" opacity=".55"/>
-            <path d="M102 120c3 5 13 5 16 0" fill="none" stroke="var(--ink)" stroke-width="3.4" stroke-linecap="round"/>
+            <!-- face. Each mood has its own eyes and mouth; CSS shows one at a time. -->
+            <g class="eyes eyes-normal">
+              <g class="eye eye-l"><ellipse cx="90" cy="98" rx="8.5" ry="10.5" fill="var(--paper)"/><g class="pupil"><circle cx="90" cy="100" r="4.6" fill="var(--ink)"/></g></g>
+              <g class="eye eye-r"><ellipse cx="132" cy="98" rx="8.5" ry="10.5" fill="var(--paper)"/><g class="pupil"><circle cx="132" cy="100" r="4.6" fill="var(--ink)"/></g></g>
+            </g>
+            <g class="eyes eyes-happy" aria-hidden="true">
+              <path d="M82 101c2-6.5 14-6.5 16 0" fill="none" stroke="var(--ink)" stroke-width="4" stroke-linecap="round"/>
+              <path d="M124 101c2-6.5 14-6.5 16 0" fill="none" stroke="var(--ink)" stroke-width="4" stroke-linecap="round"/>
+            </g>
+            <g class="eyes eyes-grumpy" aria-hidden="true">
+              <ellipse cx="90" cy="99" rx="8.5" ry="10" fill="var(--paper)"/>
+              <ellipse cx="132" cy="99" rx="8.5" ry="10" fill="var(--paper)"/>
+              <g class="pupil"><circle cx="90" cy="103" r="4.2" fill="var(--ink)"/></g>
+              <g class="pupil"><circle cx="132" cy="103" r="4.2" fill="var(--ink)"/></g>
+              <path d="M81 87h18v5.5c-4.5 4-13.5 4-18 0z" fill="var(--accent)"/>
+              <path d="M123 87h18v5.5c-4.5 4-13.5 4-18 0z" fill="var(--accent)"/>
+            </g>
+            <ellipse class="blush" cx="72" cy="116" rx="9" ry="5.5" fill="var(--accent-deep)" opacity=".55"/>
+            <ellipse class="blush" cx="150" cy="116" rx="9" ry="5.5" fill="var(--accent-deep)" opacity=".55"/>
+            <g class="mouth mouth-smile"><path d="M102 120c3 5 13 5 16 0" fill="none" stroke="var(--ink)" stroke-width="3.4" stroke-linecap="round"/></g>
+            <g class="mouth mouth-open" aria-hidden="true"><path d="M102 118c3.5 10 12.5 10 16 0z" fill="var(--ink)"/></g>
+            <g class="mouth mouth-flat" aria-hidden="true"><path d="M104 123h12" fill="none" stroke="var(--ink)" stroke-width="3.4" stroke-linecap="round"/></g>
+            <g class="mouth mouth-frown" aria-hidden="true"><path d="M103 126c3-5.5 11-5.5 14 0" fill="none" stroke="var(--ink)" stroke-width="3.4" stroke-linecap="round"/></g>
+            <g class="marks" aria-hidden="true">
+              <path class="mark mark-spark" d="M174 50l3.4 9.6 9.6 3.4-9.6 3.4-3.4 9.6-3.4-9.6-9.6-3.4 9.6-3.4z" fill="var(--accent-3)"/>
+              <text class="mark mark-q" x="176" y="76">?</text>
+            </g>
           </svg>
 
-          <svg class="char char-pip" viewBox="0 0 150 175" data-parallax="0.14" focusable="false">
+          <svg class="char char-pip" viewBox="0 0 150 175" data-parallax="0.14" data-moods="happy,surprised,think" focusable="false">
             <ellipse class="char-shadow" cx="75" cy="147" rx="25" ry="5"/>
             <path class="char-body" d="M75 34c24 0 40 18 40 45s-16 50-40 50-40-23-40-50 16-45 40-45z"/>
             <path d="M75 34V20" stroke="var(--accent-2-deep)" stroke-width="3.5" stroke-linecap="round"/>
             <circle cx="75" cy="15" r="6" fill="var(--accent-3)"/>
-            <g class="eye eye-big"><ellipse cx="75" cy="72" rx="16" ry="17" fill="var(--paper)"/><g class="pupil"><circle cx="75" cy="75" r="7.5" fill="var(--ink)"/><circle cx="71.5" cy="70" r="2.4" fill="var(--paper)"/></g></g>
-            <path d="M68 100c2.4 2.6 5.6 2.6 8 0" fill="none" stroke="var(--ink)" stroke-width="2.8" stroke-linecap="round"/>
+            <g class="eyes eyes-normal">
+              <g class="eye eye-big"><ellipse cx="75" cy="72" rx="16" ry="17" fill="var(--paper)"/><g class="pupil"><circle cx="75" cy="75" r="7.5" fill="var(--ink)"/><circle cx="71.5" cy="70" r="2.4" fill="var(--paper)"/></g></g>
+            </g>
+            <g class="eyes eyes-happy" aria-hidden="true">
+              <path d="M61 74c3.5-8 13-8 16.5 0" fill="none" stroke="var(--ink)" stroke-width="4" stroke-linecap="round"/>
+            </g>
+            <g class="eyes eyes-wide" aria-hidden="true">
+              <ellipse cx="75" cy="71" rx="19.5" ry="20.5" fill="var(--paper)"/>
+              <circle cx="75" cy="73" r="9.5" fill="var(--ink)"/>
+              <circle cx="70.5" cy="68" r="2.8" fill="var(--paper)"/>
+            </g>
+            <g class="mouth mouth-smile"><path d="M68 100c2.4 2.6 5.6 2.6 8 0" fill="none" stroke="var(--ink)" stroke-width="2.8" stroke-linecap="round"/></g>
+            <g class="mouth mouth-open" aria-hidden="true"><path d="M66 98c2 9 16 9 18 0z" fill="var(--ink)"/></g>
+            <g class="mouth mouth-o" aria-hidden="true"><ellipse cx="75" cy="102" rx="4.6" ry="5.8" fill="var(--ink)"/></g>
+            <g class="mouth mouth-flat" aria-hidden="true"><path d="M69 102h12" fill="none" stroke="var(--ink)" stroke-width="2.8" stroke-linecap="round"/></g>
+            <g class="marks" aria-hidden="true">
+              <text class="mark mark-q" x="106" y="52">?</text>
+            </g>
             <ellipse cx="54" cy="94" rx="6" ry="3.6" fill="var(--accent-2-deep)" opacity=".5"/>
             <ellipse cx="96" cy="94" rx="6" ry="3.6" fill="var(--accent-2-deep)" opacity=".5"/>
             <ellipse cx="61" cy="131" rx="9" ry="5" fill="var(--accent-2-deep)"/>
@@ -223,7 +260,7 @@
         <div class="contact-card reveal">
 
           <!-- Momo peeks over the top edge of this card. Decoration only. -->
-          <svg class="char char-momo" viewBox="0 0 150 120" aria-hidden="true" focusable="false">
+          <svg class="char char-momo" viewBox="0 0 150 120" data-moods="happy,shy,think" aria-hidden="true" focusable="false">
             <!-- ears, tucked behind the head -->
             <path d="M46 40 38 8 68 26Z" fill="var(--accent-3)"/>
             <path d="M104 40 112 8 82 26Z" fill="var(--accent-3)"/>
@@ -232,11 +269,23 @@
             <!-- head -->
             <rect class="char-body" x="26" y="24" width="98" height="76" rx="30"/>
             <!-- face -->
-            <g class="eye eye-momo-l"><ellipse cx="61" cy="58" rx="6.2" ry="7.6" fill="var(--ink)"/></g>
-            <g class="eye eye-momo-r"><ellipse cx="89" cy="58" rx="6.2" ry="7.6" fill="var(--ink)"/></g>
-            <ellipse cx="44" cy="72" rx="7.5" ry="4.2" fill="var(--accent-deep)" opacity=".5"/>
-            <ellipse cx="106" cy="72" rx="7.5" ry="4.2" fill="var(--accent-deep)" opacity=".5"/>
-            <path d="M71 70c2.4 3.2 5.6 3.2 8 0" fill="none" stroke="var(--ink)" stroke-width="2.8" stroke-linecap="round"/>
+            <g class="eyes eyes-normal">
+              <g class="eye eye-momo-l"><ellipse cx="61" cy="58" rx="6.2" ry="7.6" fill="var(--ink)"/></g>
+              <g class="eye eye-momo-r"><ellipse cx="89" cy="58" rx="6.2" ry="7.6" fill="var(--ink)"/></g>
+            </g>
+            <g class="eyes eyes-happy" aria-hidden="true">
+              <path d="M54 60c2.2-4.5 10-4.5 12.2 0" fill="none" stroke="var(--ink)" stroke-width="3.2" stroke-linecap="round"/>
+              <path d="M83 60c2.2-4.5 10-4.5 12.2 0" fill="none" stroke="var(--ink)" stroke-width="3.2" stroke-linecap="round"/>
+            </g>
+            <ellipse class="blush" cx="44" cy="72" rx="7.5" ry="4.2" fill="var(--accent-deep)" opacity=".5"/>
+            <ellipse class="blush" cx="106" cy="72" rx="7.5" ry="4.2" fill="var(--accent-deep)" opacity=".5"/>
+            <g class="mouth mouth-smile"><path d="M71 70c2.4 3.2 5.6 3.2 8 0" fill="none" stroke="var(--ink)" stroke-width="2.8" stroke-linecap="round"/></g>
+            <g class="mouth mouth-open" aria-hidden="true"><path d="M70 69c2.4 5.6 7.6 5.6 10 0z" fill="var(--ink)"/></g>
+            <g class="mouth mouth-flat" aria-hidden="true"><path d="M71 72h8" fill="none" stroke="var(--ink)" stroke-width="2.6" stroke-linecap="round"/></g>
+            <g class="mouth mouth-o" aria-hidden="true"><ellipse cx="75" cy="72" rx="3.4" ry="4.4" fill="var(--ink)"/></g>
+            <g class="marks" aria-hidden="true">
+              <text class="mark mark-q" x="124" y="40">?</text>
+            </g>
             <!-- paws over the edge -->
             <rect x="38" y="88" width="26" height="30" rx="13" fill="var(--accent-3)"/>
             <rect x="86" y="88" width="26" height="30" rx="13" fill="var(--accent-3)"/>

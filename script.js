@@ -123,7 +123,41 @@
     }, { passive: true });
   }
 
-  /* ---------- 6. Placeholder links say so instead of jumping to the top ----------
+  /* ---------- 6. Hover moods: a character reacts when the cursor lands on it ---------- */
+  if (canHover && !reduceMotion) {
+    var MOOD_MS = 2400;
+
+    Array.prototype.slice.call(document.querySelectorAll(".char[data-moods]")).forEach(function (char) {
+      var moods = (char.getAttribute("data-moods") || "").split(",").map(function (m) {
+        return m.trim();
+      }).filter(Boolean);
+      if (!moods.length) return;
+
+      var next = 0;
+      var timer;
+
+      var clearMood = function () {
+        moods.forEach(function (m) { char.classList.remove("is-" + m); });
+      };
+
+      char.addEventListener("pointerenter", function (event) {
+        if (event.pointerType !== "mouse") return; // no cursor, no reaction
+        clearTimeout(timer);
+        clearMood();
+        var mood = moods[next % moods.length];
+        next += 1;
+        char.classList.add("is-" + mood);
+        timer = setTimeout(clearMood, MOOD_MS);
+      });
+
+      char.addEventListener("pointerleave", function () {
+        clearTimeout(timer);
+        timer = setTimeout(clearMood, 300);
+      });
+    });
+  }
+
+  /* ---------- 7. Placeholder links say so instead of jumping to the top ----------
      Delete this whole block once your links point at real URLs. */
   document.addEventListener("click", function (event) {
     var link = event.target.closest("a[data-placeholder-link]");
