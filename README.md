@@ -21,7 +21,8 @@ script.js                     the small bits of movement
 README.md                     this file
 fonts.css                     the two fonts, embedded (don't edit)
 favicon.svg                   the little face in the browser tab
-portrait-placeholder.svg      stands in for your photo
+navii-portrait.jpg            your photo in the About card (680x850, 92 KB)
+portrait-placeholder.svg      the grey figure that used to stand in for your photo (now unused)
 project-placeholder.svg       stands in for project images
 ```
 
@@ -48,7 +49,7 @@ Search `index.html` for `[` to jump through the ones still open. Here's the full
 | about paragraphs | your About copy, in your own words | filled |
 | toolbox chips | tools and skills you actually use | filled (edit freely) |
 | footer | your name | filled |
-| portrait image + alt | your photo, and a description of it | **still a placeholder** |
+| portrait image + alt | your photo, and a description of it | filled (navii-portrait.jpg) |
 | work section lede | one line about the work in the grid | **still a placeholder** |
 | three project cards | title, one line, two tags, link | **still placeholders** |
 | contact line | what you want to be contacted about | **still a placeholder** |
