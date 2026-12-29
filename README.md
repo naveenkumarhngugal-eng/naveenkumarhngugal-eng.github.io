@@ -2,6 +2,8 @@
 
 One page, three files, no build tools. Open it, read it, change it.
 
+It was designed and built with AI as a pair, and every file is here for you to change.
+
 ---
 
 ## Open it
@@ -155,7 +157,7 @@ The fallback list after the comma matters. If the new font doesn't load, those a
 
 ## The characters
 
-Three of them, all hand-drawn as inline SVG inside `index.html`:
+Three of them, all drawn as inline SVG inside `index.html`:
 
 - **the blob** in the hero, who waves when you hover
 - **the one-eyed one** floating above it
