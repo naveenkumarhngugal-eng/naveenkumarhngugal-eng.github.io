@@ -22,8 +22,10 @@ README.md                     this file
 fonts.css                     the two fonts, embedded (don't edit)
 favicon.svg                   the little face in the browser tab
 navii-portrait.jpg            your photo in the About card (680x850, 92 KB)
+project-this-site.jpg         card 01's image: a crop of this site's hero (1200x750)
+project-sphinx.jpg            card 02's image: a before/after panel made for that patch (1200x750)
 portrait-placeholder.svg      the grey figure that used to stand in for your photo (now unused)
-project-placeholder.svg       stands in for project images
+project-placeholder.svg       stands in for a project image that has none yet (card 03)
 ```
 
 Everything sits in one folder, so any photo or image you add later just goes next to `index.html` and you point at it by name.
@@ -50,8 +52,9 @@ Search `index.html` for `[` to jump through the ones still open. Here's the full
 | toolbox chips | tools and skills you actually use | filled (edit freely) |
 | footer | your name | filled |
 | portrait image + alt | your photo, and a description of it | filled (navii-portrait.jpg) |
-| work section lede | one line about the work in the grid | **still a placeholder** |
-| three project cards | title, one line, two tags, link | **still placeholders** |
+| work section lede | one line about the work in the grid | filled (edit freely) |
+| project cards 01 and 02 | title, one line, what you learned, real link, image | filled |
+| project card 03 | title, one line, two tags, link | **still a placeholder** |
 | contact line | what you want to be contacted about | filled (edit the sentence to your taste) |
 | email link | your real email, in both the `href` and the text | filled (naveenkumarhngugal@gmail.com) |
 | three social links | Instagram, GitHub, LinkedIn | filled |
@@ -73,7 +76,8 @@ becomes
 1. Open `index.html` and find `<!-- 👉 TO ADD A PROJECT` (around the middle).
 2. Copy one whole block, from `<article class="card reveal">` down to its `</article>`.
 3. Paste it after the last card, inside `<div class="grid">`.
-4. Change the five placeholders inside: two tags, the title, the one line, and the link.
+4. Change the five placeholders inside: the tags, the title, the one line, the "What I learned" line, and the link.
+5. Point `src` at a real image in the same folder (1200x750 crops sit best in the grid) and rewrite its `alt`.
 
 The link is the important one:
 
@@ -81,7 +85,7 @@ The link is the important one:
 <a class="card-link" href="https://example.com/your-project">View project <span aria-hidden="true">→</span></a>
 ```
 
-Once a card has a real link, remove `data-placeholder-link` from it. While that attribute is there, clicking the link shows a small note instead of going anywhere, which is what you want while the site is still being filled in. Once every card has a real link, you can delete block 6 in `script.js`.
+Cards 01 and 02 have real links, so they no longer carry `data-placeholder-link` and clicking them opens the real thing. While that attribute is on a card, clicking the link shows a small note instead of going anywhere, which is what you want while the site is still being filled in. Once every card has a real link, you can delete block 6 in `script.js`.
 
 There's a dashed "Your next project goes here" tile at the end of the grid. Delete that whole `<article class="card card-add reveal">` block when you have three real projects.
 
