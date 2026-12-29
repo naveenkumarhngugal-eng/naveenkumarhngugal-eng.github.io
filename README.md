@@ -37,23 +37,23 @@ Every spot that needs you reads like this:
 
 They're easy to spot in the browser: they show up grey with a dotted orange underline. In the code, each one has a comment above it starting with `👉`.
 
-Search `index.html` for `[` to jump through them all. Here's the full list:
+Search `index.html` for `[` to jump through the ones still open. Here's the full list:
 
-| Where | What to write |
-|---|---|
-| `<title>` | the browser tab title |
-| `description` meta tag | one line for when someone shares the link |
-| hero eyebrow | your city |
-| hero lede | one line about what you do |
-| about paragraphs | two short paragraphs, who you are and what you're working toward |
-| toolbox chips | tools and skills you actually use |
-| portrait image + alt | your photo, and a description of it |
-| work section lede | one line about the work in the grid |
-| three project cards | title, one line, two tags, link |
-| contact line | what you want to be contacted about |
-| email link | your real email, in both the `href` and the text |
-| three social links | Instagram, GitHub, LinkedIn |
-| footer | your name |
+| Where | What goes there | Status |
+|---|---|---|
+| `<title>` | the browser tab title | filled |
+| `description` meta tag | one line for when someone shares the link | filled |
+| hero eyebrow | your city | filled (Shivamogga) |
+| hero lede | one line about what you do | filled |
+| about paragraphs | your About copy, in your own words | filled |
+| toolbox chips | tools and skills you actually use | filled (edit freely) |
+| footer | your name | filled |
+| portrait image + alt | your photo, and a description of it | **still a placeholder** |
+| work section lede | one line about the work in the grid | **still a placeholder** |
+| three project cards | title, one line, two tags, link | **still placeholders** |
+| contact line | what you want to be contacted about | **still a placeholder** |
+| email link | your real email, in both the `href` and the text | **still a placeholder** |
+| three social links | Instagram, GitHub, LinkedIn | **still placeholders** |
 
 When a slot is filled, delete the `class="ph"` on that element so the grey dotted style goes away. For example:
 
