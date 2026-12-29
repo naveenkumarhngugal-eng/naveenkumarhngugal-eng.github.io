@@ -128,6 +128,24 @@ h1, h2, h3 {
 }
 .skip-link:focus { left: 0; }
 
+/* ---------- 3b. READING PROGRESS ---------- */
+.progress {
+  position: fixed;
+  inset: 0 0 auto 0;
+  height: 3px;
+  z-index: 60;
+  pointer-events: none;
+}
+.progress span {
+  display: block;
+  height: 100%;
+  width: 100%;
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+  background: linear-gradient(90deg, var(--accent), var(--accent-3));
+  transition: transform .12s linear;
+}
+
 /* ---------- 5. HEADER ---------- */
 .site-header {
   position: fixed;
@@ -188,6 +206,8 @@ h1, h2, h3 {
   transition: transform .3s var(--ease);
 }
 .site-nav a:hover { color: var(--ink); }
+.site-nav a.is-active { color: var(--ink); }
+.site-nav a.is-active::after { transform: scaleX(1); }
 .site-nav a:hover::after { transform: scaleX(1); }
 
 /* ---------- 6. HERO ---------- */
@@ -512,6 +532,11 @@ h1, h2, h3 {
   font-size: var(--step--1);
   color: var(--ink-2);
 }
+@media (hover: hover) {
+  .chip { transition: transform .25s var(--ease), border-color .25s var(--ease), color .25s var(--ease); }
+  .chip:hover { transform: translateY(-2px) rotate(-1.5deg); border-color: var(--accent); color: var(--ink); }
+}
+
 
 .portrait {
   margin: 0;
@@ -531,6 +556,40 @@ h1, h2, h3 {
   z-index: -1;
   opacity: .9;
 }
+/* Momo perched on the corner of the photo. Her paws hang over the rim. */
+.char-momo-about {
+  position: absolute;
+  bottom: 100%;
+  left: -0.9rem;
+  margin-bottom: -1.9rem;
+  width: 7.6rem;
+  z-index: 2;
+}
+.char-momo-about .char-body { fill: var(--accent-3); }
+
+.about-sign {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .35rem .8rem;
+  max-width: 46ch;
+  margin-top: 1.7rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+  font-size: var(--step--1);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+.about-sign b {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 600;
+  letter-spacing: .01em;
+  text-transform: none;
+  color: var(--ink);
+}
+
 .portrait img {
   width: 100%;
   aspect-ratio: 4 / 5;
@@ -567,10 +626,25 @@ h1, h2, h3 {
 .card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); border-color: color-mix(in srgb, var(--line) 40%, var(--accent)); }
 
 .card-media {
+  position: relative;
   aspect-ratio: 16 / 10;
   overflow: hidden;
   background: var(--paper-2);
   border-bottom: 1px solid var(--line);
+}
+.card-num {
+  position: absolute;
+  left: .85rem;
+  top: .85rem;
+  z-index: 1;
+  padding: .18rem .55rem;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--ink-2);
+  font-size: .7rem;
+  letter-spacing: .09em;
+  font-variant-numeric: tabular-nums;
 }
 .card-media img {
   width: 100%;
@@ -738,7 +812,8 @@ h1, h2, h3 {
   .stage { justify-self: center; max-width: 330px; order: 2; margin-top: 0.5rem; }
   .hero-copy { order: 1; }
   .about-grid { grid-template-columns: minmax(0, 1fr); }
-  .portrait { justify-self: start; max-width: 320px; margin-bottom: 0.5rem; }
+  .portrait { justify-self: start; max-width: 320px; margin-top: 3.9rem; margin-bottom: 0.5rem; }
+  .char-momo-about { width: 5.4rem; left: -0.5rem; margin-bottom: -1.3rem; }
 }
 
 @media (max-width: 720px) {

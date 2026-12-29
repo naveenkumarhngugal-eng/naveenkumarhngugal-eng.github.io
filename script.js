@@ -157,7 +157,38 @@
     });
   }
 
-  /* ---------- 7. Placeholder links say so instead of jumping to the top ----------
+  /* ---------- 7. Reading progress, and which section you're looking at ---------- */
+  var progressBar = document.querySelector("[data-progress]");
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a[href^="#"]'));
+  var navTargets = navLinks.map(function (link) {
+    return document.querySelector(link.getAttribute("href"));
+  });
+
+  if (progressBar || navLinks.length) {
+    var onRead = function () {
+      if (progressBar) {
+        var max = document.documentElement.scrollHeight - window.innerHeight;
+        var done = max > 0 ? window.scrollY / max : 0;
+        done = Math.min(1, Math.max(0, done));
+        progressBar.style.transform = "scaleX(" + done.toFixed(4) + ")";
+      }
+      if (navLinks.length) {
+        var line = window.scrollY + window.innerHeight * 0.35;
+        var current = -1;
+        navTargets.forEach(function (section, i) {
+          if (section && section.offsetTop <= line) current = i;
+        });
+        navLinks.forEach(function (link, i) {
+          link.classList.toggle("is-active", i === current);
+        });
+      }
+    };
+    onRead();
+    window.addEventListener("scroll", onRead, { passive: true });
+    window.addEventListener("resize", onRead, { passive: true });
+  }
+
+  /* ---------- 8. Placeholder links say so instead of jumping to the top ----------
      Delete this whole block once your links point at real URLs. */
   document.addEventListener("click", function (event) {
     var link = event.target.closest("a[data-placeholder-link]");

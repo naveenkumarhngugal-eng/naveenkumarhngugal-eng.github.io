@@ -150,7 +150,7 @@ Three of them, all hand-drawn as inline SVG inside `index.html`:
 
 - **the blob** in the hero, who waves when you hover
 - **the one-eyed one** floating above it
-- **the cat** peeking over the top of the contact card
+- **the cat**, in two places: sitting on the corner of your photo in About, and peeking over the top of the contact card
 
 Their colours come from the palette (`--accent`, `--accent-2`, `--accent-3`), so they change with your colours.
 
@@ -158,7 +158,7 @@ Each one also reacts when the cursor lands on it. The moods are listed in the `d
 
 - the blob: `happy,think,grumpy`
 - the one-eyed one: `happy,surprised,think`
-- the cat: `happy,shy,think`
+- the cat, both copies: `happy,shy,think`
 
 It moves to the next mood on each hover, so hovering a few times shows them all. Happy gives it closed happy eyes, a grin, a little bounce and a sparkle. Thinking rolls the eyes up, flattens the mouth, tilts the head and floats a question mark. Grumpy drops the eyelids into a heavy brow and turns the corners of the mouth down. Surprised pops the eye wide open, and shy hides the eyes behind happy lids and turns the cheeks up.
 
@@ -178,12 +178,21 @@ The eyes follow your cursor on desktop, and the characters drift slightly as you
 
 ## Publishing it later
 
-Nothing here is online yet, and nothing needs to be. When you're ready, the two easiest options:
+It is already published: GitHub Pages, from the `main` branch of `naveenkumarhngugal-eng/naveenkumarhngugal-eng.github.io`. Edit a file in the repo (or upload a changed one), commit, and the site rebuilds on its own in about a minute at the same URL.
 
-- **Netlify Drop** (netlify.com/drop): drag the whole folder onto the page, get a link in seconds. Free.
-- **GitHub Pages**: push the folder to a repo, then Settings → Pages → deploy from the main branch.
+To publish somewhere else instead, **Netlify Drop** (netlify.com/drop) takes the whole folder and gives you a link in seconds.
 
-Before you publish, fill in the real email and social links, or the site will ship with placeholders on it.
+Before you publish anywhere else, fill in the real email and social links, or the site will ship with placeholders on it.
+
+---
+
+## The small pieces that make it feel alive
+
+- **Reading line.** The thin gradient bar across the very top fills as you scroll the page. `script.js` block 7, styled in `styles.css` section 3b.
+- **Nav highlight.** The section you're currently looking at gets underlined in the header. Same block of `script.js`.
+- **Project numbers.** Each card has a small `01`, `02`, `03` badge in the corner of its image. Change or delete the `<span class="card-num">` inside a card.
+- **Signature.** The `Navii · PESITM, Shivamogga · 2026` line under the skill chips closes the About section. Edit it in `index.html` next to the chips.
+- **Chips.** The skill chips tilt a little on hover, on desktop only.
 
 ---
 

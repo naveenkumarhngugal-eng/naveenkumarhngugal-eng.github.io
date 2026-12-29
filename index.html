@@ -24,6 +24,9 @@
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
 
+  <!-- thin line across the top that fills as you read -->
+  <div class="progress" aria-hidden="true"><span data-progress></span></div>
+
   <!-- ============ HEADER ============ -->
   <header class="site-header" data-header>
     <div class="wrap header-inner">
@@ -162,6 +165,7 @@
           <p class="body about-lede">Hi, I'm Navii.</p>
           <p class="body">I'm in my second year of Information Science at PESITM, Shivamogga, and I'm the person who takes things apart to see how they work, then spends twice as long putting them back together.</p>
           <p class="body">What pulls me is the gap between an idea and something people can actually open. I write Python and C, Java came from coursework I actually enjoyed, and right now I'm learning how real software gets built and shipped. Cybersecurity is next on the list - I've started poking at it from the wrong side of the fence, which is the fun side.</p>
+          <p class="body">I'm curious about anything I meet for the first time, and I don't leave it alone until I know why it happens, what it's for, where it shows up and when it breaks. The things I mean are real-world problems.</p>
           <p class="body">I also edit video and have for years - college events, cricket, anything with a story in it. Turns out timing matters just as much in code.</p>
           <p class="body">Right now: building things, sending pull requests to projects I actually use, and hunting for problems worth solving.</p>
 
@@ -173,11 +177,40 @@
             <li class="chip">AI (learning)</li>
             <li class="chip">CapCut</li>
           </ul>
+
+          <p class="about-sign"><b>Navii</b> <span>PESITM, Shivamogga · 2026</span></p>
         </div>
 
         <figure class="portrait reveal">
           <!-- 👉 CHANGE: swap navii-portrait.jpg for a newer photo (4:5 crop) and rewrite the alt. -->
           <div class="portrait-frame">
+            <!-- Momo sits on the corner of the photo. Decoration only; her hover moods work here too. -->
+            <svg class="char char-momo-about" viewBox="0 0 150 120" data-moods="happy,shy,think" aria-hidden="true" focusable="false">
+              <path d="M46 40 38 8 68 26Z" fill="var(--accent-3)"/>
+              <path d="M104 40 112 8 82 26Z" fill="var(--accent-3)"/>
+              <path d="M49 36 45 18 60 27Z" fill="var(--accent-3-deep)" opacity=".45"/>
+              <path d="M101 36 105 18 90 27Z" fill="var(--accent-3-deep)" opacity=".45"/>
+              <rect class="char-body" x="26" y="24" width="98" height="76" rx="30"/>
+              <g class="eyes eyes-normal">
+                <g class="eye eye-momo-l"><ellipse cx="61" cy="58" rx="6.2" ry="7.6" fill="var(--ink)"/></g>
+                <g class="eye eye-momo-r"><ellipse cx="89" cy="58" rx="6.2" ry="7.6" fill="var(--ink)"/></g>
+              </g>
+              <g class="eyes eyes-happy" aria-hidden="true">
+                <path d="M54 60c2.2-4.5 10-4.5 12.2 0" fill="none" stroke="var(--ink)" stroke-width="3.2" stroke-linecap="round"/>
+                <path d="M83 60c2.2-4.5 10-4.5 12.2 0" fill="none" stroke="var(--ink)" stroke-width="3.2" stroke-linecap="round"/>
+              </g>
+              <ellipse class="blush" cx="44" cy="72" rx="7.5" ry="4.2" fill="var(--accent-deep)" opacity=".5"/>
+              <ellipse class="blush" cx="106" cy="72" rx="7.5" ry="4.2" fill="var(--accent-deep)" opacity=".5"/>
+              <g class="mouth mouth-smile"><path d="M71 70c2.4 3.2 5.6 3.2 8 0" fill="none" stroke="var(--ink)" stroke-width="2.8" stroke-linecap="round"/></g>
+              <g class="mouth mouth-open" aria-hidden="true"><path d="M70 69c2.4 5.6 7.6 5.6 10 0z" fill="var(--ink)"/></g>
+              <g class="mouth mouth-flat" aria-hidden="true"><path d="M71 72h8" fill="none" stroke="var(--ink)" stroke-width="2.6" stroke-linecap="round"/></g>
+              <g class="mouth mouth-o" aria-hidden="true"><ellipse cx="75" cy="72" rx="3.4" ry="4.4" fill="var(--ink)"/></g>
+              <g class="marks" aria-hidden="true">
+                <text class="mark mark-q" x="124" y="40">?</text>
+              </g>
+              <rect x="38" y="88" width="26" height="30" rx="13" fill="var(--accent-3)"/>
+              <rect x="86" y="88" width="26" height="30" rx="13" fill="var(--accent-3)"/>
+            </svg>
             <img src="navii-portrait.jpg"
                  alt="Navii standing outdoors in a light checked shirt and glasses, arms folded, looking off to the side"
                  width="680" height="850" loading="lazy">
@@ -201,6 +234,7 @@
                and change the five placeholders inside it. Delete the "add" tile at the end once you have 3+ real ones. -->
           <article class="card reveal">
             <div class="card-media">
+              <span class="card-num" aria-hidden="true">01</span>
               <img src="project-placeholder.svg" alt="[ Screenshot or still from this project ]"
                    width="1200" height="750" loading="lazy">
             </div>
@@ -217,6 +251,7 @@
 
           <article class="card reveal">
             <div class="card-media">
+              <span class="card-num" aria-hidden="true">02</span>
               <img src="project-placeholder.svg" alt="[ Screenshot from this project ]"
                    width="1200" height="750" loading="lazy">
             </div>
@@ -233,6 +268,7 @@
 
           <article class="card reveal">
             <div class="card-media">
+              <span class="card-num" aria-hidden="true">03</span>
               <img src="project-placeholder.svg" alt="[ Screenshot from this project ]"
                    width="1200" height="750" loading="lazy">
             </div>
