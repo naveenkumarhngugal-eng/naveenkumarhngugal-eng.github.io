@@ -1,0 +1,186 @@
+# Navii's website
+
+One page, three files, no build tools. Open it, read it, change it.
+
+---
+
+## Open it
+
+Double-click `index.html`. That's it. Everything works from your own folder, including the fonts.
+
+To edit, open the files in any text editor (VS Code, Notepad, whatever you use). Save, then refresh the browser.
+
+---
+
+## What's in here
+
+```
+index.html                    the page: all the words and structure
+styles.css                    how it looks: colours, type, spacing
+script.js                     the small bits of movement
+README.md                     this file
+assets/
+  favicon.svg                 the little face in the browser tab
+  portrait-placeholder.svg    stands in for your photo
+  project-placeholder.svg     stands in for project images
+  fonts/fonts.css             the two fonts, embedded (don't edit)
+```
+
+---
+
+## Fill in your stuff
+
+Every spot that needs you reads like this:
+
+> `[ One line about what you do ]`
+
+They're easy to spot in the browser: they show up grey with a dotted orange underline. In the code, each one has a comment above it starting with `👉`.
+
+Search `index.html` for `[` to jump through them all. Here's the full list:
+
+| Where | What to write |
+|---|---|
+| `<title>` | the browser tab title |
+| `description` meta tag | one line for when someone shares the link |
+| hero eyebrow | your city |
+| hero lede | one line about what you do |
+| about paragraphs | two short paragraphs, who you are and what you're working toward |
+| toolbox chips | tools and skills you actually use |
+| portrait image + alt | your photo, and a description of it |
+| work section lede | one line about the work in the grid |
+| three project cards | title, one line, two tags, link |
+| contact line | what you want to be contacted about |
+| email link | your real email, in both the `href` and the text |
+| three social links | Instagram, GitHub, LinkedIn |
+| footer | your name |
+
+When a slot is filled, delete the `class="ph"` on that element so the grey dotted style goes away. For example:
+
+```html
+<p class="hero-lede ph">[ One line about what you do ]</p>
+```
+becomes
+```html
+<p class="hero-lede">I edit video and I'm learning to build things.</p>
+```
+
+---
+
+## Add a project
+
+1. Open `index.html` and find `<!-- 👉 TO ADD A PROJECT` (around the middle).
+2. Copy one whole block, from `<article class="card reveal">` down to its `</article>`.
+3. Paste it after the last card, inside `<div class="grid">`.
+4. Change the five placeholders inside: two tags, the title, the one line, and the link.
+
+The link is the important one:
+
+```html
+<a class="card-link" href="https://example.com/your-project">View project <span aria-hidden="true">→</span></a>
+```
+
+Once a card has a real link, remove `data-placeholder-link` from it. While that attribute is there, clicking the link shows a small note instead of going anywhere, which is what you want while the site is still being filled in. Once every card has a real link, you can delete block 6 in `script.js`.
+
+There's a dashed "Your next project goes here" tile at the end of the grid. Delete that whole `<article class="card card-add reveal">` block when you have three real projects.
+
+---
+
+## Add your photo
+
+1. Put your photo in the `assets` folder, for example `assets/me.jpg`.
+2. In `index.html`, find the portrait block in the about section.
+3. Change `src` to your file name, and rewrite `alt` so it describes the photo:
+
+```html
+<img src="assets/me.jpg" alt="Navii at a laptop, mid edit" width="640" height="800" loading="lazy">
+```
+
+Keep `width` and `height` roughly right (a 4:5 photo works best). They stop the page from jumping while the image loads.
+
+The same goes for project images: drop the file in `assets`, change the `src` and the `alt` on the card you're filling in. Around 1200 × 750 looks best there.
+
+---
+
+## Change the colours
+
+Open `styles.css`. Section 2 near the top is the whole palette:
+
+```css
+--paper:        #FBF6EE;   /* page background            */
+--ink:          #191512;   /* main text, near-black      */
+--accent:       #F15A3C;   /* coral, the main pop        */
+--accent-2:     #2E9C7D;   /* mint                       */
+--accent-3:     #F5C452;   /* butter                     */
+```
+
+Change a hex code and save. Everything that uses that colour follows: buttons, the characters, the highlight behind your name, the contact card.
+
+Two things to know:
+
+- Each colour has a `-deep` and an `-ink` partner. Those are the darker versions used for faces and for text. If you change `--accent`, change `--accent-deep` and `--accent-ink` to a darker shade of the same hue, or the faces and links will look washed out.
+- `--ink` is also the contact card's background. If you make it light, the text on that card will disappear. Change `--paper` and `--ink` together if you want a light card.
+
+Want to check a colour is readable? Put the text colour and the background colour into any contrast checker and aim for 4.5 or higher for body text.
+
+---
+
+## Change the fonts
+
+The two fonts are Bricolage Grotesque (headings) and Inter (body). They're embedded inside `assets/fonts/fonts.css` so the site still looks right when you open it from your own folder, which browsers otherwise block.
+
+To swap them, the simplest way is Google Fonts:
+
+1. Go to fonts.google.com, pick a font, copy the `<link>` it gives you.
+2. Paste that link into `index.html` where it says `<!-- fonts -->` near the top, above the `styles.css` line.
+3. In `styles.css`, section 3, change `--font-display` or `--font-body` to the new font's name.
+
+```css
+--font-display: "Your New Font", ui-sans-serif, system-ui, sans-serif;
+```
+
+The fallback list after the comma matters. If the new font doesn't load, those are what shows instead, so leave them in.
+
+---
+
+## The characters
+
+Three of them, all hand-drawn as inline SVG inside `index.html`:
+
+- **the blob** in the hero, who waves when you hover
+- **the one-eyed one** floating above it
+- **the cat** peeking over the top of the contact card
+
+Their colours come from the palette (`--accent`, `--accent-2`, `--accent-3`), so they change with your colours.
+
+Their movement lives in `styles.css` section 7:
+
+- `@keyframes float` is the gentle up and down
+- `@keyframes blink` squashes the eyes shut
+- `@keyframes wave` swings the arm
+
+If you want them to stop moving, delete the `animation` lines on `.char-blob`, `.char-pip` and `.eye`. To remove a character entirely, delete its whole `<svg>` block in `index.html`.
+
+The eyes follow your cursor on desktop, and the characters drift slightly as you scroll. Both are in `script.js` (blocks 4 and 5) and both switch off for anyone who has reduced motion turned on.
+
+---
+
+## Publishing it later
+
+Nothing here is online yet, and nothing needs to be. When you're ready, the two easiest options:
+
+- **Netlify Drop** (netlify.com/drop): drag the whole folder onto the page, get a link in seconds. Free.
+- **GitHub Pages**: push the folder to a repo, then Settings → Pages → deploy from the main branch.
+
+Before you publish, fill in the real email and social links, or the site will ship with placeholders on it.
+
+---
+
+## What's already handled
+
+- Works on a phone, a tablet and a desktop.
+- Real text, not images of text, so it can be read, searched and translated.
+- Every link and button is reachable with the Tab key, with a visible outline.
+- The characters are marked as decoration, so screen readers skip them and never read a shape out loud.
+- Every image has `alt` text. When you add your own, describe what's in the photo in a few words.
+- The animations switch off for anyone whose device asks for reduced motion.
+- The page is about 40 KB of HTML, CSS and JS, plus about 170 KB of embedded font data. Nothing loads from anywhere else, so it works offline and has no third-party trackers.

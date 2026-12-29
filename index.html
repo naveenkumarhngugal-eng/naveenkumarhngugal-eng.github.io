@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- 👉 CHANGE: the tab title. Keep it short. -->
+  <title>Navii · video editor &amp; ISE student</title>
+
+  <!-- 👉 CHANGE: what shows up when someone shares the link. -->
+  <meta name="description" content="[ One line about you and the work you do. ]">
+
+  <meta name="theme-color" content="#FBF6EE">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <!-- fonts: see "Change the fonts" in README.md before editing the next line -->
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Tells CSS that JavaScript is on, so scroll reveals only hide things when JS can bring them back. -->
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
+</head>
+
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" data-header>
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Navii, back to top">
+        <svg class="brand-face" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <circle cx="16" cy="17" r="13" fill="var(--accent)"/>
+          <circle cx="11.5" cy="15" r="2.1" fill="var(--paper)"/>
+          <circle cx="20.5" cy="15" r="2.1" fill="var(--paper)"/>
+          <path d="M13 21c1.7 1.9 4.3 1.9 6 0" fill="none" stroke="var(--paper)" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        <!-- 👉 CHANGE: your name, or a nickname you like seeing in the corner. -->
+        <span class="brand-name">Navii</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Sections of this page">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Portfolio · <span class="ph">[ your city ]</span></p>
+
+          <h1 class="hero-title" id="hero-title">
+            <span class="hero-line">Hi, I'm</span>
+            <span class="hero-line hero-name">Navii<span class="hero-dot">.</span></span>
+          </h1>
+
+          <!-- 👉 CHANGE: one line about you. Example: "I cut video for stories that deserve it, and I'm learning to build software." -->
+          <p class="hero-lede ph">[ One line about what you do ]</p>
+
+          <!-- 👉 These three came from what you've told us. Edit or delete any that feel wrong. -->
+          <ul class="hero-meta">
+            <li>ISE student, PESITM Shivamogga</li>
+            <li>Video editor</li>
+            <li>Learning to build</li>
+          </ul>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#work">See my work</a>
+            <a class="btn btn-ghost" href="#contact">Say hi</a>
+          </div>
+        </div>
+
+        <!-- Characters are decoration: screen readers skip them, they never sit on top of text. -->
+        <div class="stage" aria-hidden="true">
+          <span class="stage-blob"></span>
+
+          <svg class="char char-blob" viewBox="0 0 220 220" data-parallax="-0.09" focusable="false">
+            <ellipse class="char-shadow" cx="110" cy="166" rx="50" ry="8"/>
+            <!-- arm, left -->
+            <path class="arm arm-left" d="M52 128c-14 6-22 16-24 28" fill="none" stroke="var(--accent-deep)" stroke-width="10" stroke-linecap="round"/>
+            <!-- body -->
+            <path class="char-body" d="M110 34c33 0 58 21 62 52 4 33-24 62-62 62s-66-29-62-62c4-31 29-52 62-52z"/>
+            <!-- arm, right (waves hello) -->
+            <g class="arm arm-right">
+              <path d="M166 114c15-3 26-12 31-25" fill="none" stroke="var(--accent-deep)" stroke-width="10" stroke-linecap="round"/>
+              <circle cx="199" cy="85" r="7" fill="var(--accent-deep)"/>
+            </g>
+            <!-- face -->
+            <g class="eye eye-l"><ellipse cx="90" cy="98" rx="8.5" ry="10.5" fill="var(--paper)"/><g class="pupil"><circle cx="90" cy="100" r="4.6" fill="var(--ink)"/></g></g>
+            <g class="eye eye-r"><ellipse cx="132" cy="98" rx="8.5" ry="10.5" fill="var(--paper)"/><g class="pupil"><circle cx="132" cy="100" r="4.6" fill="var(--ink)"/></g></g>
+            <ellipse cx="72" cy="116" rx="9" ry="5.5" fill="var(--accent-deep)" opacity=".55"/>
+            <ellipse cx="150" cy="116" rx="9" ry="5.5" fill="var(--accent-deep)" opacity=".55"/>
+            <path d="M102 120c3 5 13 5 16 0" fill="none" stroke="var(--ink)" stroke-width="3.4" stroke-linecap="round"/>
+          </svg>
+
+          <svg class="char char-pip" viewBox="0 0 150 175" data-parallax="0.14" focusable="false">
+            <ellipse class="char-shadow" cx="75" cy="147" rx="25" ry="5"/>
+            <path class="char-body" d="M75 34c24 0 40 18 40 45s-16 50-40 50-40-23-40-50 16-45 40-45z"/>
+            <path d="M75 34V20" stroke="var(--accent-2-deep)" stroke-width="3.5" stroke-linecap="round"/>
+            <circle cx="75" cy="15" r="6" fill="var(--accent-3)"/>
+            <g class="eye eye-big"><ellipse cx="75" cy="72" rx="16" ry="17" fill="var(--paper)"/><g class="pupil"><circle cx="75" cy="75" r="7.5" fill="var(--ink)"/><circle cx="71.5" cy="70" r="2.4" fill="var(--paper)"/></g></g>
+            <path d="M68 100c2.4 2.6 5.6 2.6 8 0" fill="none" stroke="var(--ink)" stroke-width="2.8" stroke-linecap="round"/>
+            <ellipse cx="54" cy="94" rx="6" ry="3.6" fill="var(--accent-2-deep)" opacity=".5"/>
+            <ellipse cx="96" cy="94" rx="6" ry="3.6" fill="var(--accent-2-deep)" opacity=".5"/>
+            <ellipse cx="61" cy="131" rx="9" ry="5" fill="var(--accent-2-deep)"/>
+            <ellipse cx="89" cy="131" rx="9" ry="5" fill="var(--accent-2-deep)"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="wrap about-grid">
+        <div class="about-copy reveal">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>01 · About</p>
+          <h2 class="h2" id="about-title">A bit about me</h2>
+
+          <!-- 👉 CHANGE: two short paragraphs. Write like you talk. 3 lines each is plenty. -->
+          <p class="body ph">[ Who you are and what you're into. Where you study, what you make, what got you started. ]</p>
+          <p class="body ph">[ What you're working toward right now: the skills you're building, the kind of work you want. ]</p>
+
+          <!-- 👉 CHANGE: things you actually use. Add or delete <li> lines freely. -->
+          <ul class="toolbox" aria-label="Tools and skills">
+            <li class="chip ph">[ tool ]</li>
+            <li class="chip ph">[ skill ]</li>
+            <li class="chip ph">[ tool ]</li>
+            <li class="chip ph">[ skill ]</li>
+          </ul>
+        </div>
+
+        <figure class="portrait reveal">
+          <!-- 👉 CHANGE: put your photo in the assets folder, then change src to "assets/your-photo.jpg".
+               Also rewrite alt so it describes the photo for someone who can't see it. -->
+          <div class="portrait-frame">
+            <img src="assets/portrait-placeholder.svg"
+                 alt="[ Describe the photo, e.g. Navii editing on a laptop ]"
+                 width="640" height="800" loading="lazy">
+          </div>
+          <figcaption class="ph">[ optional caption ]</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ WORK ============ -->
+    <section class="section work" id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>02 · Work</p>
+          <h2 class="h2" id="work-title">Things I've made</h2>
+          <p class="section-lede ph">[ One line about the kind of work in this grid: edits, builds, experiments. ]</p>
+        </header>
+
+        <div class="grid">
+
+          <!-- 👉 TO ADD A PROJECT: copy one whole <article class="card"> block, paste it after the last one,
+               and change the five placeholders inside it. Delete the "add" tile at the end once you have 3+ real ones. -->
+          <article class="card reveal">
+            <div class="card-media">
+              <img src="assets/project-placeholder.svg" alt="[ Screenshot or still from this project ]"
+                   width="1200" height="750" loading="lazy">
+            </div>
+            <div class="card-body">
+              <ul class="tags" aria-label="Project tags">
+                <li class="ph">[ tag ]</li>
+                <li class="ph">[ tag ]</li>
+              </ul>
+              <h3 class="card-title ph">[ Project title ]</h3>
+              <p class="card-text ph">[ One line: what it does and who it's for. ]</p>
+              <a class="card-link" href="#" data-placeholder-link>[ View project ] <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-media">
+              <img src="assets/project-placeholder.svg" alt="[ Screenshot or still from this project ]"
+                   width="1200" height="750" loading="lazy">
+            </div>
+            <div class="card-body">
+              <ul class="tags" aria-label="Project tags">
+                <li class="ph">[ tag ]</li>
+                <li class="ph">[ tag ]</li>
+              </ul>
+              <h3 class="card-title ph">[ Project title ]</h3>
+              <p class="card-text ph">[ One line: what it does and who it's for. ]</p>
+              <a class="card-link" href="#" data-placeholder-link>[ View project ] <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-media">
+              <img src="assets/project-placeholder.svg" alt="[ Screenshot or still from this project ]"
+                   width="1200" height="750" loading="lazy">
+            </div>
+            <div class="card-body">
+              <ul class="tags" aria-label="Project tags">
+                <li class="ph">[ tag ]</li>
+                <li class="ph">[ tag ]</li>
+              </ul>
+              <h3 class="card-title ph">[ Project title ]</h3>
+              <p class="card-text ph">[ One line: what it does and who it's for. ]</p>
+              <a class="card-link" href="#" data-placeholder-link>[ View project ] <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="card card-add reveal">
+            <p class="card-add-plus" aria-hidden="true">+</p>
+            <p class="card-add-text">Your next project goes here</p>
+            <p class="card-add-hint">Copy a card in <code>index.html</code> and fill it in. This tile is scaffolding, delete it when you're done.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <div class="contact-card reveal">
+
+          <!-- Momo peeks over the top edge of this card. Decoration only. -->
+          <svg class="char char-momo" viewBox="0 0 150 120" aria-hidden="true" focusable="false">
+            <!-- ears, tucked behind the head -->
+            <path d="M46 40 38 8 68 26Z" fill="var(--accent-3)"/>
+            <path d="M104 40 112 8 82 26Z" fill="var(--accent-3)"/>
+            <path d="M49 36 45 18 60 27Z" fill="var(--accent-3-deep)" opacity=".45"/>
+            <path d="M101 36 105 18 90 27Z" fill="var(--accent-3-deep)" opacity=".45"/>
+            <!-- head -->
+            <rect class="char-body" x="26" y="24" width="98" height="76" rx="30"/>
+            <!-- face -->
+            <g class="eye eye-momo-l"><ellipse cx="61" cy="58" rx="6.2" ry="7.6" fill="var(--ink)"/></g>
+            <g class="eye eye-momo-r"><ellipse cx="89" cy="58" rx="6.2" ry="7.6" fill="var(--ink)"/></g>
+            <ellipse cx="44" cy="72" rx="7.5" ry="4.2" fill="var(--accent-deep)" opacity=".5"/>
+            <ellipse cx="106" cy="72" rx="7.5" ry="4.2" fill="var(--accent-deep)" opacity=".5"/>
+            <path d="M71 70c2.4 3.2 5.6 3.2 8 0" fill="none" stroke="var(--ink)" stroke-width="2.8" stroke-linecap="round"/>
+            <!-- paws over the edge -->
+            <rect x="38" y="88" width="26" height="30" rx="13" fill="var(--accent-3)"/>
+            <rect x="86" y="88" width="26" height="30" rx="13" fill="var(--accent-3)"/>
+          </svg>
+
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>03 · Contact</p>
+          <h2 class="h2" id="contact-title">Let's make something</h2>
+
+          <!-- 👉 CHANGE: what you'd like people to write to you about. -->
+          <p class="body ph">[ One line: what you'd like to be contacted about, e.g. edits, collabs, internships. ]</p>
+
+          <!-- 👉 CHANGE: your real email, in both the href and the text. -->
+          <a class="mail" href="mailto:you@example.com"><span class="ph">[ you@example.com ]</span></a>
+
+          <!-- 👉 CHANGE: real links. Set href to the full URL and swap the placeholder text for the label you want. -->
+          <ul class="socials">
+            <li><a href="#" data-placeholder-link>[ Instagram ]</a></li>
+            <li><a href="#" data-placeholder-link>[ GitHub ]</a></li>
+            <li><a href="#" data-placeholder-link>[ LinkedIn ]</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© <span data-year>2026</span> <span class="ph">[ your name ]</span></p>
+      <p class="footer-note">Built by hand, one section at a time.</p>
+      <a class="footer-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" role="img" aria-label="Portrait placeholder">
+  <rect width="640" height="800" fill="#F3EADC"/>
+  <rect x="36" y="36" width="568" height="728" rx="24" fill="none" stroke="#D9CBB4" stroke-width="3" stroke-dasharray="14 12"/>
+  <g fill="none" stroke="#C6B69C" stroke-width="8" stroke-linecap="round">
+    <circle cx="320" cy="330" r="86"/>
+    <path d="M180 620c18-92 74-140 140-140s122 48 140 140"/>
+  </g>
+  <text x="320" y="700" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#A2917A">your photo goes here</text>
+</svg>
